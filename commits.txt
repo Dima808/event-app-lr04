@@ -1,0 +1,11 @@
+7c4fbfa Clarify verification steps
+8ac5751 Resolve merge conflict
+518cb2a Asynchronous fetch for remote changes
+4b6a2da Prepare independent heading on feature-docs
+9f5b2c6 Revert added paragraph
+26be97d Add paragraph for revert
+7606967 Add setup documentation
+b85db00 Add initial documentation
+1c3e003 Change heading text
+7b7b92b Add blue CSS style to heading
+e163952 Add initial HTML file
