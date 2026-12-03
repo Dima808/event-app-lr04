@@ -27,3 +27,7 @@ Alternative path: revert to restore previous state.
 For MARO, separate Telegram bot changes from admin panel work and review both interfaces before merging. For BBQ, isolate styling changes from content changes and preview both before merging. These are proposed workflows for the real projects.
 
 The Fetch command refreshes remote-tracking references. Pull integrates the selected upstream branch.
+
+## Verification
+
+Check the heading in a browser and review the diff before merging.
