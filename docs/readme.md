@@ -25,5 +25,3 @@ Alternative path: revert to restore previous state.
 ## Application to MARO and BBQ
 
 For MARO, separate Telegram bot changes from admin panel work and review both interfaces before merging. For BBQ, isolate styling changes from content changes and preview both before merging. These are proposed workflows for the real projects.
-
-Temporary paragraph for the revert exercise.
